@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#f4f6f8"/>
+  <text x="40" y="55" font-family="Arial, sans-serif" font-size="34" fill="#1f2937" font-weight="700">IoT ECG Monitoring - Expected Output Preview</text>
+
+  <!-- OLED panel mock -->
+  <rect x="40" y="100" width="500" height="540" rx="18" fill="#111827"/>
+  <rect x="65" y="140" width="450" height="450" rx="8" fill="#000000" stroke="#374151"/>
+
+  <text x="80" y="170" font-family="monospace" font-size="20" fill="#ffffff">ECG LIVE</text>
+  <text x="370" y="170" font-family="monospace" font-size="20" fill="#ffffff">BPM: 78</text>
+  <line x1="70" y1="185" x2="510" y2="185" stroke="#4b5563" stroke-width="2"/>
+
+  <!-- ECG waveform -->
+  <polyline fill="none" stroke="#e5e7eb" stroke-width="2"
+    points="80,360 95,360 110,360 125,360 140,358 155,356 170,354 185,350 200,345 215,335 230,320 245,220 260,360 275,365 290,360 305,355 320,352 335,350 350,348 365,344 380,340 395,330 410,250 425,360 440,363 455,360 470,358 485,355 500,352"/>
+
+  <text x="80" y="570" font-family="monospace" font-size="20" fill="#ffffff">ADC: 2051</text>
+
+  <text x="75" y="625" font-family="Arial, sans-serif" font-size="18" fill="#e5e7eb">SH1107 OLED (128x128) mock display</text>
+
+  <!-- ThingSpeak panel mock -->
+  <rect x="580" y="100" width="580" height="540" rx="18" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="610" y="145" font-family="Arial, sans-serif" font-size="28" fill="#111827" font-weight="700">ThingSpeak Dashboard (Web)</text>
+  <text x="610" y="180" font-family="Arial, sans-serif" font-size="18" fill="#4b5563">Channel: ECG Monitor</text>
+
+  <!-- Chart area -->
+  <rect x="610" y="210" width="520" height="320" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="610" y1="530" x2="1130" y2="530" stroke="#9ca3af"/>
+  <line x1="610" y1="210" x2="610" y2="530" stroke="#9ca3af"/>
+
+  <!-- ECG cloud line -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="3"
+    points="620,420 650,418 680,417 710,415 740,412 770,405 800,395 830,360 860,250 890,410 920,420 950,415 980,405 1010,395 1040,360 1070,300 1100,390"/>
+
+  <text x="620" y="560" font-family="Arial, sans-serif" font-size="16" fill="#374151">field1: ECG_RAW</text>
+  <text x="780" y="560" font-family="Arial, sans-serif" font-size="16" fill="#374151">field2: BPM</text>
+  <text x="900" y="560" font-family="Arial, sans-serif" font-size="16" fill="#374151">field3: LEADS_OFF</text>
+
+  <text x="610" y="600" font-family="Arial, sans-serif" font-size="17" fill="#374151">Update interval: every 20 seconds</text>
+</svg>
